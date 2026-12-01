@@ -22,7 +22,7 @@ Acá muestro dos sistemas que construí, con un video demo de cada uno.
 
 ▶️ **Video completo (1:36):**
 
-https://github.com/user-attachments/assets/53a03186-9de6-4ac9-b9bc-b84d0b8536d0
+https://github.com/user-attachments/assets/67791f35-3010-486f-8197-f37202f7f1fd
 
 > En la demo se usan **datos ficticios**: los datos reales de los clientes nunca salen del entorno productivo.
 
@@ -72,7 +72,7 @@ Una aplicación web a la que se entra desde cualquier dispositivo y que permite:
 
 ▶️ **Video completo (1:02):**
 
-https://github.com/user-attachments/assets/67791f35-3010-486f-8197-f37202f7f1fd
+https://github.com/user-attachments/assets/53a03186-9de6-4ac9-b9bc-b84d0b8536d0
 
 ### Qué es
 Un sistema web que acompaña al paciente en todo su paso por el hospital: el turno o el ingreso por guardia, la historia clínica, la internación en una cama, los cuidados de enfermería y la facturación. Trabaja con **5 roles** (Administrador, Médico, Enfermero, Recepcionista y Paciente), y cada uno ve y hace solo lo que le corresponde.
